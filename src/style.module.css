@@ -1,0 +1,10 @@
+.text {
+  display: block;
+  line-height: 1.2;
+}
+
+/* kelime başına odak: opaklık ve dikey kayma gsap ile sürülür */
+.blurWord {
+  display: inline-block;
+  will-change: transform, opacity;
+}

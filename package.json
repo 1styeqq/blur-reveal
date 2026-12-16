@@ -1,0 +1,27 @@
+{
+  "name": "blur-reveal",
+  "version": "0.1.0",
+  "description": "focus reveal for react: blurred block sharpens while its words rise, built on gsap",
+  "license": "MIT",
+  "author": "1styeqq",
+  "type": "module",
+  "main": "src/index.js",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/1styeqq/blur-reveal.git"
+  },
+  "keywords": [
+    "react",
+    "gsap",
+    "animation"
+  ],
+  "peerDependencies": {
+    "react": ">=18",
+    "gsap": ">=3.12"
+  }
+}
